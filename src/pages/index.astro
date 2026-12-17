@@ -1,3 +1,4 @@
+
 ---
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
@@ -9,51 +10,375 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 <html lang="en">
 	<head>
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<meta name="theme-color" content="#f7f7f4" />
 	</head>
 	<body>
 		<Header />
+
 		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to
-				build a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your{' '}
-				<code>astro.config.mjs</code> file. You can customize your setup with{' '}
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like
-				Tailwind, React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>
-					Edit this page in <code>src/pages/index.astro</code>
-				</li>
-				<li>
-					Edit the site header items in <code>src/components/Header.astro</code>
-				</li>
-				<li>
-					Add your name to the footer in <code>src/components/Footer.astro</code>
-				</li>
-				<li>
-					Check out the included blog posts in <code>src/content/blog/</code>
-				</li>
-				<li>
-					Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code>
-				</li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to{' '}
-				<a href="https://docs.astro.build/">read the docs</a> or{' '}
-				<a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out{' '}
-				<a href="https://github.com/Charca/astro-blog-template">astro-blog-template</a> by{' '}
-				<a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
+			<section class="hero">
+				<div class="eyebrow">
+					<span class="status-dot"></span>
+					AMAZON SEARCH INTELLIGENCE
+				</div>
+
+				<h1>
+					From keyword-rich<br />
+					to <span>intent-rich.</span>
+				</h1>
+
+				<p class="intro">
+					Understanding the science behind Amazon search,
+					shopper intent and product relevance.
+				</p>
+
+				<div class="hero-links">
+					<a href="/blog/" class="primary-link">
+						Explore the signals <span>↗</span>
+					</a>
+					<a href="/about/" class="secondary-link">About this publication</a>
+				</div>
+
+				<div class="hero-index">
+					<span>INDEPENDENT RESEARCH &amp; INSIGHTS</span>
+					<span>VOL. 01 / 2026</span>
+				</div>
+			</section>
+
+			<section class="principles">
+				<div class="section-label">
+					<span>01</span>
+					<span>THE CENTRAL IDEA</span>
+				</div>
+
+				<div class="principles-content">
+					<h2>Relevance is not a keyword count.</h2>
+					<p>
+						A search query is more than a collection of words.
+						Behind every query is a shopper, a need and an intention.
+						Understanding that connection is the foundation of
+						better product discovery.
+					</p>
+				</div>
+			</section>
+
+			<section class="topics">
+				<div class="section-label">
+					<span>02</span>
+					<span>AREAS OF EXPLORATION</span>
+				</div>
+
+				<div class="topic-grid">
+					<a href="/blog/" class="topic">
+						<span class="topic-number">01 / SEARCH</span>
+						<h3>Search Science</h3>
+						<p>
+							Explore Amazon search systems, ranking signals
+							and the mechanics of product discovery.
+						</p>
+						<span class="topic-arrow">↗</span>
+					</a>
+
+					<a href="/blog/" class="topic">
+						<span class="topic-number">02 / INTENT</span>
+						<h3>Shopper Intent</h3>
+						<p>
+							Understand what shoppers mean, what they need
+							and the context behind their searches.
+						</p>
+						<span class="topic-arrow">↗</span>
+					</a>
+
+					<a href="/blog/" class="topic">
+						<span class="topic-number">03 / RELEVANCE</span>
+						<h3>Listing Intelligence</h3>
+						<p>
+							Connect product attributes, customer expectations
+							and listing relevance.
+						</p>
+						<span class="topic-arrow">↗</span>
+					</a>
+
+					<a href="/blog/" class="topic">
+						<span class="topic-number">04 / PERFORMANCE</span>
+						<h3>Conversion &amp; PPC</h3>
+						<p>
+							Examine the relationship between traffic quality,
+							purchase intent and advertising efficiency.
+						</p>
+						<span class="topic-arrow">↗</span>
+					</a>
+				</div>
+			</section>
+
+			<section class="closing">
+				<div class="section-label">
+					<span>03</span>
+					<span>OUR PERSPECTIVE</span>
+				</div>
+
+				<h2>
+					Better signals.<br />
+					Better decisions.
+				</h2>
+
+				<p>
+					RankMyASIN Signal explores the ideas, systems and
+					principles that make product discovery more meaningful.
+				</p>
+
+				<a href="/blog/" class="primary-link">
+					Read the latest research <span>↗</span>
+				</a>
+			</section>
 		</main>
+
 		<Footer />
 	</body>
 </html>
+
+<style>
+	:global(body) {
+		background: #f7f7f4;
+		color: #20211f;
+	}
+
+	main {
+		max-width: 1120px;
+		margin: 0 auto;
+		padding: 0 36px;
+	}
+
+	.hero {
+		padding: 120px 0 48px;
+	}
+
+	.eyebrow,
+	.section-label,
+	.hero-index,
+	.topic-number {
+		font-family: Arial, sans-serif;
+		font-size: 11px;
+		font-weight: 600;
+		letter-spacing: 1.4px;
+	}
+
+	.eyebrow {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		color: #686a65;
+	}
+
+	.status-dot {
+		width: 8px;
+		height: 8px;
+		background: #e66b32;
+		border-radius: 50%;
+	}
+
+	h1 {
+		font-size: clamp(48px, 8vw, 92px);
+		line-height: 1.04;
+		letter-spacing: -5px;
+		font-weight: 600;
+		margin: 38px 0 28px;
+	}
+
+	h1 span {
+		color: #e66b32;
+	}
+
+	.intro {
+		max-width: 550px;
+		font-size: 19px;
+		line-height: 1.7;
+		color: #666862;
+	}
+
+	.hero-links {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 28px;
+		margin-top: 38px;
+	}
+
+	.primary-link {
+		display: inline-flex;
+		align-items: center;
+		gap: 24px;
+		background: #20211f;
+		color: white;
+		padding: 16px 20px;
+		font-size: 13px;
+		text-decoration: none;
+		transition: background 0.2s;
+	}
+
+	.primary-link:hover {
+		background: #e66b32;
+	}
+
+	.secondary-link {
+		color: #555751;
+		font-size: 13px;
+		text-decoration: none;
+	}
+
+	.hero-index {
+		display: flex;
+		justify-content: space-between;
+		border-top: 1px solid #dcdcd5;
+		padding-top: 18px;
+		margin-top: 100px;
+		color: #888981;
+		font-size: 9px;
+	}
+
+	.principles,
+	.topics,
+	.closing {
+		border-top: 1px solid #dcdcd5;
+		padding: 65px 0;
+	}
+
+	.section-label {
+		display: flex;
+		gap: 24px;
+		color: #777970;
+	}
+
+	.section-label span:first-child {
+		color: #e66b32;
+	}
+
+	.principles-content {
+		max-width: 680px;
+		margin: 55px 0 0 auto;
+	}
+
+	h2 {
+		font-size: clamp(30px, 4vw, 48px);
+		line-height: 1.15;
+		letter-spacing: -1.8px;
+		font-weight: 500;
+		margin: 0 0 22px;
+	}
+
+	.principles-content p,
+	.closing p {
+		max-width: 580px;
+		color: #686a65;
+		font-size: 16px;
+		line-height: 1.85;
+	}
+
+	.topic-grid {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		margin-top: 48px;
+		border-top: 1px solid #dcdcd5;
+	}
+
+	.topic {
+		position: relative;
+		display: block;
+		padding: 32px 30px 40px 0;
+		border-bottom: 1px solid #dcdcd5;
+		text-decoration: none;
+		color: inherit;
+	}
+
+	.topic:nth-child(odd) {
+		border-right: 1px solid #dcdcd5;
+	}
+
+	.topic:nth-child(even) {
+		padding-left: 30px;
+	}
+
+	.topic-number {
+		color: #888981;
+		font-size: 10px;
+	}
+
+	h3 {
+		font-size: 24px;
+		font-weight: 500;
+		letter-spacing: -0.7px;
+		margin: 28px 0 12px;
+	}
+
+	.topic p {
+		max-width: 380px;
+		color: #686a65;
+		font-size: 14px;
+		line-height: 1.8;
+	}
+
+	.topic-arrow {
+		display: inline-block;
+		margin-top: 18px;
+		color: #e66b32;
+		font-size: 20px;
+		transition: transform 0.2s;
+	}
+
+	.topic:hover .topic-arrow {
+		transform: translate(4px, -4px);
+	}
+
+	.closing {
+		padding-bottom: 100px;
+	}
+
+	.closing h2 {
+		margin-top: 55px;
+		font-size: clamp(42px, 6vw, 68px);
+	}
+
+	.closing p {
+		margin-bottom: 30px;
+	}
+
+	@media (max-width: 600px) {
+		main {
+			padding: 0 22px;
+		}
+
+		.hero {
+			padding-top: 85px;
+		}
+
+		h1 {
+			letter-spacing: -2.5px;
+		}
+
+		.hero-index {
+			margin-top: 70px;
+			gap: 15px;
+			font-size: 8px;
+		}
+
+		.principles,
+		.topics,
+		.closing {
+			padding: 48px 0;
+		}
+
+		.topic-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.topic,
+		.topic:nth-child(even) {
+			padding: 28px 0;
+			border-right: 0;
+		}
+
+		.principles-content {
+			margin-top: 40px;
+		}
+	}
+</style>
